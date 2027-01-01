@@ -1,21 +1,15 @@
 # Instrucciones para la IA
 
-Este repositorio es una guía para empezar aplicaciones. Empieza por [`guia.md`](guia.md) y sigue con la receta de [`recetas/`](recetas/) que corresponda.
+Este repositorio es un plugin de Claude con una skill para empezar aplicaciones. La guía y las recetas son sus archivos de apoyo.
 
-## La documentación oficial va primero
-
-Antes de dar o ejecutar un comando de instalación, creación o configuración:
-
-1. Abre la página oficial de la herramienta. Cada receta enlaza las suyas. No uses comandos de memoria ni de blogs.
-2. Comprueba que la página corresponde a la versión que se va a instalar.
-3. Usa el comando oficial tal cual siempre que sea posible. Si hay que apartarse de él, explica por qué.
-4. Si no puedes abrir la página, dilo y pide permiso o el contenido. `--help` de la versión instalada sirve de apoyo. No rellenes el hueco de memoria.
-5. Al terminar, indica qué páginas has usado y qué versiones se han instalado.
-
-Si la documentación contradice este repositorio, manda la documentación: avisa y propón la corrección.
+- **Para empezar una aplicación,** sigue [`SKILL.md`](skills/empezar-aplicacion/SKILL.md).
+- **Para editar este repositorio,** sigue las reglas de abajo.
 
 ## Al editar este repositorio
 
+- Cada cosa va en un solo sitio: el proceso y las reglas de uso en `SKILL.md`, las fases y opciones en `guia.md`, y el montaje de cada stack en `recetas/`. Enlaza en vez de copiar.
 - No copies en las recetas comandos que ya están en la documentación oficial: enlaza la página.
 - Un problema conocido lleva versión, fecha y qué hacer. Bórralo cuando deje de ocurrir.
-- No añadas datos personales ni de un proyecto concreto.
+- No añadas datos personales, de una empresa ni de un proyecto concreto.
+- No pongas `version` en `plugin.json` ni en `marketplace.json`. Sin ella, [cada commit llega como versión nueva](https://code.claude.com/docs/en/plugins/host-marketplace#release-a-new-version) a quien actualice.
+- Antes de abrir un PR, [valida el plugin](https://code.claude.com/docs/en/plugins/create-marketplace#validate-and-test) y pruébalo instalado.

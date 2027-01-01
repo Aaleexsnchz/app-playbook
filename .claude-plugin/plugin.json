@@ -1,0 +1,8 @@
+{
+  "name": "app-playbook",
+  "description": "Guía y proceso para empezar una aplicación: preguntas, decisiones, fases y recetas",
+  "author": {
+    "name": "Alejandro"
+  },
+  "repository": "https://github.com/Aaleexsnchz/app-playbook"
+}
