@@ -19,7 +19,7 @@ Sirve para la nube y para la terminal, si entras con esa cuenta. En [Plugins](ht
 
 ### En un solo ordenador
 
-Sirve también con otra cuenta de Claude, por ejemplo la del trabajo. Git debe poder leer el repositorio sin pedir la contraseña. [Documentación](https://code.claude.com/docs/en/plugins/install#add-a-private-marketplace).
+Sirve también con otra cuenta de Claude, por ejemplo la del trabajo. Git debe poder leer el repositorio sin pedir la contraseña: con una clave SSH, o con `gh auth login` y después `gh auth setup-git`. [Documentación](https://code.claude.com/docs/en/plugins/install#add-a-private-marketplace).
 
 ```bash
 claude plugin marketplace add Aaleexsnchz/app-playbook
