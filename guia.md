@@ -2,6 +2,8 @@
 
 Contesta primero las siete preguntas, sigue las fases en orden y consulta las tablas de opciones solo cuando llegues a cada decisión. Los enlaces respaldan datos; la columna «Por defecto» es una recomendación y se puede cambiar.
 
+**Los comandos, siempre de la documentación oficial.** Cambian con cada versión, así que no se escriben de memoria ni se copian de una guía, tampoco de esta. Vale para ti y para cualquier IA que la use. Las [recetas](recetas/) indican el orden, las comprobaciones y la página oficial de cada paso.
+
 ## Preguntas que se contestan primero
 
 | Pregunta | Qué cambia según la respuesta |
@@ -41,7 +43,7 @@ Cada fase termina con una comprobación. Lo que no aparece en una fase puede esp
 
 ### 3. Base técnica
 
-- Backend y frontend creados con los comandos oficiales; hay una [receta para FastAPI y React](recetas/fastapi-react.md)
+- Backend y frontend creados con los comandos de la documentación oficial; hay una [receta para FastAPI y React](recetas/fastapi-react.md)
 - Espera mínima para versiones nuevas, **antes de añadir dependencias**
 - Lint, formato, tipos y un primer test en cada parte
 - Variables de entorno, con un `.env.example` sin valores
@@ -199,7 +201,7 @@ Comprobado: 1-ene-2027.
 
 | Decisión | Por defecto | Alternativas y límites |
 | --- | --- | --- |
-| Detectar claves | [Betterleaks](https://github.com/betterleaks/betterleaks), antes del commit y en cada PR | El autor de [Gitleaks](https://github.com/gitleaks/gitleaks) solo publicará parches de seguridad. En Betterleaks, desactiva la validación: [envía las claves a su proveedor](https://github.com/betterleaks/betterleaks/blob/main/docs/v2_migration.md) |
+| Detectar claves | [Betterleaks](https://github.com/betterleaks/betterleaks), antes del commit y en cada PR | El autor de [Gitleaks](https://github.com/gitleaks/gitleaks) solo publicará parches de seguridad. En Betterleaks, no actives la validación (`-v` o `-a`): [envía las claves a su proveedor](https://github.com/betterleaks/betterleaks/blob/main/docs/v2_migration.md) |
 | Versiones nuevas | Esperar 7 días en uv y pnpm | pnpm ya [espera 1 día por defecto](https://pnpm.io/supply-chain-security). En uv, un parche urgente necesita una excepción con `exclude-newer-package` |
 | Actualizar dependencias | Dependabot, una vez al mes y [con la misma espera](https://docs.astral.sh/uv/guides/integration/dependabot/) | Renovate, con varios repositorios o reglas complejas |
 | Avisos de vulnerabilidades | Dependabot | Con pnpm 12 y la versión fijada, [no crea avisos](https://docs.github.com/en/code-security/reference/supply-chain-security/supported-ecosystems-and-repositories): añade `pnpm audit` |
@@ -224,11 +226,11 @@ Revísala al empezar cada proyecto y, como mucho, cada seis meses. Precios, plan
 
 1. **Al empezar un proyecto:** vuelve a comprobar solo las tablas que vayas a usar y cambia su fecha.
 2. **Durante el proyecto:** apunta en el registro lo que te haya sorprendido o hecho perder tiempo.
-3. **Al terminar la base:** corrige los comandos que hayan cambiado.
+3. **Al terminar la base:** añade a la receta los problemas nuevos, con versión y fecha, borra los que ya no ocurran y corrige los enlaces rotos.
 
 **Para añadir una tecnología,** escribe una fila con cuándo elegirla, su límite principal, el coste y un enlace oficial. Pasa a ser la opción por defecto cuando la hayas usado en un proyecto. Si cambia el lenguaje o el framework, añade otra receta en la carpeta [`recetas/`](recetas/).
 
-**Para usarla con Claude,** dale acceso a este repositorio o clónalo junto al proyecto, y pídele: «Lee `guia.md` y la receta que corresponda. Hazme las preguntas iniciales, comprueba en fuentes oficiales las opciones que apliquen y crea una issue por cada punto de las fases 2 a 4. No instales nada sin mi visto bueno».
+**Para usarla con Claude,** dale acceso a este repositorio o clónalo junto al proyecto, y pídele: «Lee `AGENTS.md`, `guia.md` y la receta que corresponda. Hazme las preguntas iniciales, comprueba en fuentes oficiales las opciones que apliquen y crea una issue por cada punto de las fases 2 a 4, con el enlace a su documentación oficial. Usa los comandos de esa documentación, no los de memoria. No instales nada sin mi visto bueno».
 
 Si Claude no puede acceder al repositorio, por ejemplo con una cuenta del trabajo, copia los archivos en el proyecto. Esa copia no se actualiza sola.
 
@@ -239,3 +241,4 @@ Si Claude no puede acceder al repositorio, por ejemplo con una cuenta del trabaj
 | 1-ene-2027 | Primera versión, con receta para FastAPI y React |
 | 1-ene-2027 | ty sustituye a Pyright como opción por defecto, tras comparar ambos y Pyrefly; la receta del backend se ha vuelto a probar con ty |
 | 1-ene-2027 | La guía pasa a este repositorio, que es la versión que se mantiene |
+| 1-ene-2027 | Las recetas dejan de copiar comandos: enlazan la documentación oficial y guardan el orden, las comprobaciones y los problemas conocidos |
