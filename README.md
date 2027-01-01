@@ -11,7 +11,7 @@ Plugin de Claude para empezar una aplicación: qué decidir, qué configurar y e
 
 ## Instalarlo
 
-Elige una de las dos formas. Mientras el repositorio sea privado, las dos necesitan acceso a él en GitHub.
+Elige una de las dos formas.
 
 ### En tu cuenta de Claude
 
@@ -19,7 +19,7 @@ Sirve para la nube y para la terminal, si entras con esa cuenta. En [Plugins](ht
 
 ### En un solo ordenador
 
-Sirve también con otra cuenta de Claude, por ejemplo la del trabajo. Git debe poder leer el repositorio sin pedir la contraseña: con una clave SSH, o con `gh auth login` y después `gh auth setup-git`. [Documentación](https://code.claude.com/docs/en/plugins/install#add-a-private-marketplace).
+Sirve también con otra cuenta de Claude, por ejemplo la del trabajo. [Documentación](https://code.claude.com/docs/en/plugins/install#add-a-marketplace).
 
 ```bash
 claude plugin marketplace add Aaleexsnchz/app-playbook
@@ -45,3 +45,7 @@ claude plugin update app-playbook@aaleexsnchz
 ```
 
 Los precios, los planes gratuitos y las versiones caducan: cada tabla indica cuándo se comprobó. La guía explica [cómo mantenerla](skills/empezar-aplicacion/guia.md#cómo-mantener-la-guía).
+
+## Licencia
+
+[MIT](LICENSE): puedes usarlo, cambiarlo y compartirlo si conservas el aviso de autoría.
