@@ -37,6 +37,11 @@ Tus proyectos no guardan una copia de la guía, solo sus propias decisiones.
 Los cambios se hacen solo en este repositorio.
 
 - **Cuenta de Claude:** se actualiza desde [tus plugins](https://claude.ai/customize/plugins/yours), con **Check for updates** o **Sync automatically**.
-- **Un solo ordenador:** `claude plugin update app-playbook@aaleexsnchz`, o activa la actualización automática en `/plugin`, pestaña **Marketplaces**.
+- **Un solo ordenador:** en `/plugin`, pestaña **Marketplaces**, elige `aaleexsnchz` y activa la actualización automática. Para hacerlo a mano desde la terminal, usa los dos comandos: el segundo no encuentra los cambios sin el primero (comprobado con Claude Code 2.1.358, 1-ene-2027).
+
+```bash
+claude plugin marketplace update aaleexsnchz
+claude plugin update app-playbook@aaleexsnchz
+```
 
 Los precios, los planes gratuitos y las versiones caducan: cada tabla indica cuándo se comprobó. La guía explica [cómo mantenerla](skills/empezar-aplicacion/guia.md#cómo-mantener-la-guía).
