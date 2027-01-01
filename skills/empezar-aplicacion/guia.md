@@ -230,9 +230,7 @@ Revísala al empezar cada proyecto y, como mucho, cada seis meses. Precios, plan
 
 **Para añadir una tecnología,** escribe una fila con cuándo elegirla, su límite principal, el coste y un enlace oficial. Pasa a ser la opción por defecto cuando la hayas usado en un proyecto. Si cambia el lenguaje o el framework, añade otra receta en la carpeta [`recetas/`](recetas/).
 
-**Para usarla con Claude,** dale acceso a este repositorio o clónalo junto al proyecto, y pídele: «Lee `AGENTS.md`, `guia.md` y la receta que corresponda. Hazme las preguntas iniciales, comprueba en fuentes oficiales las opciones que apliquen y crea una issue por cada punto de las fases 2 a 4, con el enlace a su documentación oficial. Usa los comandos de esa documentación, no los de memoria. No instales nada sin mi visto bueno».
-
-Si Claude no puede acceder al repositorio, por ejemplo con una cuenta del trabajo, copia los archivos en el proyecto. Esa copia no se actualiza sola.
+**Los cambios se hacen en el repositorio [app-playbook](https://github.com/Aaleexsnchz/app-playbook),** nunca en una copia instalada, que se sustituye al actualizar.
 
 ### Registro de cambios
 
@@ -242,3 +240,4 @@ Si Claude no puede acceder al repositorio, por ejemplo con una cuenta del trabaj
 | 1-ene-2027 | ty sustituye a Pyright como opción por defecto, tras comparar ambos y Pyrefly; la receta del backend se ha vuelto a probar con ty |
 | 1-ene-2027 | La guía pasa a este repositorio, que es la versión que se mantiene |
 | 1-ene-2027 | Las recetas dejan de copiar comandos: enlazan la documentación oficial y guardan el orden, las comprobaciones y los problemas conocidos |
+| 1-ene-2027 | La guía y las recetas pasan a ser los archivos de apoyo de la skill `empezar-aplicacion`, que se instala como plugin |

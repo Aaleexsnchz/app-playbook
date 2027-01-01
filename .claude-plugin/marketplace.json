@@ -1,0 +1,14 @@
+{
+  "name": "aaleexsnchz",
+  "description": "Plugins de Aaleexsnchz para Claude",
+  "owner": {
+    "name": "Alejandro"
+  },
+  "plugins": [
+    {
+      "name": "app-playbook",
+      "source": "./",
+      "description": "Guía y proceso para empezar una aplicación: preguntas, decisiones, fases y recetas"
+    }
+  ]
+}

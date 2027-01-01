@@ -1,18 +1,42 @@
 # app-playbook
 
-Guía en español para empezar una aplicación: qué decidir, qué configurar y en qué momento, con opciones comparadas y enlaces a las fuentes.
+Plugin de Claude para empezar una aplicación: qué decidir, qué configurar y en qué momento, con opciones comparadas y enlaces a las fuentes. Lleva una skill que dirige el proceso y la guía en la que se apoya.
 
 | Archivo | Contenido |
 | --- | --- |
-| [`guia.md`](guia.md) | Preguntas iniciales, siete fases y tablas de opciones |
-| [`recetas/fastapi-react.md`](recetas/fastapi-react.md) | Orden, comprobaciones, documentación oficial y problemas conocidos para montar la base con FastAPI y React |
-| [`AGENTS.md`](AGENTS.md) | Reglas para una IA que use o edite este repositorio |
+| [`SKILL.md`](skills/empezar-aplicacion/SKILL.md) | Los pasos que sigue Claude |
+| [`guia.md`](skills/empezar-aplicacion/guia.md) | Preguntas iniciales, siete fases y tablas de opciones |
+| [`recetas/fastapi-react.md`](skills/empezar-aplicacion/recetas/fastapi-react.md) | Orden, comprobaciones, documentación oficial y problemas conocidos para FastAPI y React |
+| [`AGENTS.md`](AGENTS.md) | Reglas para una IA que edite este repositorio |
 
-## Cómo usarla
+## Instalarlo
 
-1. Contesta las [preguntas que van primero](guia.md#preguntas-que-se-contestan-primero).
-2. Sigue las [fases](guia.md#qué-configurar-y-cuándo) en orden. Cada una termina con una comprobación.
-3. Consulta las tablas de opciones cuando llegues a cada decisión.
-4. Toma los comandos de la documentación oficial que enlaza la receta, no de memoria.
+Elige una de las dos formas. Mientras el repositorio sea privado, las dos necesitan acceso a él en GitHub.
 
-Los precios, los planes gratuitos y las versiones caducan: cada tabla indica cuándo se comprobó. La guía explica también [cómo mantenerla](guia.md#cómo-mantener-la-guía) y cómo usarla con Claude.
+### En tu cuenta de Claude
+
+Sirve para la nube y para la terminal, si entras con esa cuenta. En [Plugins](https://claude.ai/customize/plugins), elige **Add > Add marketplace**, escribe `Aaleexsnchz/app-playbook` y añade el plugin `app-playbook`. [Documentación](https://claude.com/docs/plugins/overview#find-and-add-a-plugin).
+
+### En un solo ordenador
+
+Sirve también con otra cuenta de Claude, por ejemplo la del trabajo. Git debe poder leer el repositorio sin pedir la contraseña. [Documentación](https://code.claude.com/docs/en/plugins/install#add-a-private-marketplace).
+
+```bash
+claude plugin marketplace add Aaleexsnchz/app-playbook
+claude plugin install app-playbook@aaleexsnchz
+```
+
+## Usarlo
+
+Escribe `/app-playbook:empezar-aplicacion` o di «quiero empezar una app nueva». Claude lee la guía, respeta lo que el proyecto ya tenga decidido y pide permiso antes de crear issues o instalar algo.
+
+Tus proyectos no guardan una copia de la guía, solo sus propias decisiones.
+
+## Actualizarlo
+
+Los cambios se hacen solo en este repositorio.
+
+- **Cuenta de Claude:** se actualiza desde [tus plugins](https://claude.ai/customize/plugins/yours), con **Check for updates** o **Sync automatically**.
+- **Un solo ordenador:** `claude plugin update app-playbook@aaleexsnchz`, o activa la actualización automática en `/plugin`, pestaña **Marketplaces**.
+
+Los precios, los planes gratuitos y las versiones caducan: cada tabla indica cuándo se comprobó. La guía explica [cómo mantenerla](skills/empezar-aplicacion/guia.md#cómo-mantener-la-guía).
