@@ -156,6 +156,8 @@ No empezaría con [FastAPI Users](https://github.com/fastapi-users/fastapi-users
 
 **Vercel gratis con repositorios privados:** [solo despliega commits del dueño de la cuenta](https://vercel.com/docs/git#using-hobby-teams), y no admite repositorios privados de una organización. Los commits hechos por una IA pueden quedar bloqueados.
 
+**Para buscar otros servicios con plan gratuito:** [free-for-dev](https://github.com/ripienaar/free-for-dev) los ordena por tipo. La mantiene la comunidad, y estar en la lista no garantiza calidad ni seguridad. Confirma los límites, y si piden tarjeta, en la web oficial de cada servicio. No añadas uno solo porque sea gratis: es otra cuenta y otro sitio con datos.
+
 **Para no quedar atado:** configuración en variables de entorno, Postgres estándar y lo propio de cada proveedor solo en sus archivos de configuración. Añade Docker cuando haya que mover la aplicación o igualar entornos.
 
 ## Opciones: repositorio, forma de trabajo y calidad
@@ -241,3 +243,4 @@ Revísala al empezar cada proyecto y, como mucho, cada seis meses. Precios, plan
 | 1-ene-2027 | La guía pasa a este repositorio, que es la versión que se mantiene |
 | 1-ene-2027 | Las recetas dejan de copiar comandos: enlazan la documentación oficial y guardan el orden, las comprobaciones y los problemas conocidos |
 | 1-ene-2027 | La guía y las recetas pasan a ser los archivos de apoyo de la skill `empezar-aplicacion`, que se instala como plugin |
+| 2-ene-2027 | Se enlaza free-for-dev para buscar servicios con plan gratuito |
